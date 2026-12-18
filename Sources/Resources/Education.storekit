@@ -1,0 +1,87 @@
+{
+  "identifier" : "4E5A6F70-9B61-4E52-9C1A-2C7D3E5B8A41",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6842833918",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 0,
+    "_locale" : "zh_CN",
+    "_renewalBillingIssuesEnabled" : false,
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ],
+    "_timeRate" : 0
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "2928",
+      "localizations" : [
+
+      ],
+      "name" : "单词卡会员",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "7.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "2928",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "每周自动续订，解锁会员专属绘本、儿歌与课堂回放。",
+              "displayName" : "周会员",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "com.speaking.quiz.comet.week.jr",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "Weekly Quantum",
+          "subscriptionGroupID" : "2928",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "2929",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "每年自动续订，解锁会员专属绘本、儿歌与课堂回放。",
+              "displayName" : "年会员",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "com.speaking.quiz.comet.year.jr",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Yearly Quantum",
+          "subscriptionGroupID" : "2928",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

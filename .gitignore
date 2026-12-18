@@ -4,7 +4,6 @@ AGENTS.md
 project.xcworkspace
 # xcshareddata
 xcuserdata/
-*.xcworkspace
 node_modules/
 dist/
 build/
@@ -15,10 +14,8 @@ coverage/
 #CocoaPod
 Pods/
 **/Pods/
-Podfile.lock
-**/Podfile.lock
-
 # Factory project defaults
 /build/
+/build.log
 /DerivedData/
 /AGENTS.md

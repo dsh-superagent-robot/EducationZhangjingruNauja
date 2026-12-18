@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "project": "EducationZhangjingruNauja",
+  "bundleIdentifier": "com.speaking.quiz.comet",
+  "architecture": "EventDrivenState",
+  "recordedAt": "2026-12-18T20:15:00+08:00",
+  "build": {
+    "command": "xcodebuild -workspace EducationZhangjingruNauja.xcworkspace -scheme EducationZhangjingruNauja -configuration Debug -sdk iphonesimulator -destination 'platform=iOS Simulator,id=C77C9031-1D55-4C92-83DF-0300CFC22F42' -derivedDataPath build build CODE_SIGNING_ALLOWED=NO",
+    "result": "BUILD SUCCEEDED",
+    "artifact": "build/Build/Products/Debug-iphonesimulator/EducationZhangjingruNauja.app",
+    "deviceFamily": [1],
+    "appExtensions": [],
+    "swiftVersion": "6.0",
+    "strictConcurrency": "complete"
+  },
+  "dependencies": {
+    "cocoapods": true,
+    "pod": "AliyunOSSiOS",
+    "resolvedVersion": "2.10.22",
+    "embeddedFramework": "AliyunOSSiOS.framework"
+  },
+  "runtimeChecks": [
+    { "screen": "隐私协议", "method": "simulator screenshot + OCR", "result": "通过：同意并继续/不同意与协议入口可见" },
+    { "screen": "三页首次引导", "method": "simulator screenshot + OCR", "result": "通过：第1/2页功能页与继续按钮、第3页复用订阅页" },
+    { "screen": "首页", "method": "simulator screenshot + OCR", "result": "通过：轮播、金刚区、课堂作业、消息条、底部TabBar可见" },
+    { "screen": "课表", "method": "simulator screenshot + OCR", "result": "通过：周日开始的周视图、待上/已上、去选班与课堂操作可见" },
+    { "screen": "学习中心", "method": "simulator screenshot + OCR", "result": "通过：Hero、学员切换、报告卡、示范/学员音频与星级可见" },
+    { "screen": "个人中心", "method": "simulator screenshot + OCR", "result": "通过：学员、课时、积分、订单、会员入口可见；无登录/注销入口" },
+    { "screen": "内容专区/绘本", "method": "simulator screenshot + OCR", "result": "通过：绘本与儿歌入口、朗读/录音与会员锁定可见" },
+    { "screen": "任务中心", "method": "simulator screenshot + OCR", "result": "通过：任务卡、分享海报、上传截图与审核状态可见" },
+    { "screen": "积分/订单/抽奖/试听/关于", "method": "simulator screenshot + OCR", "result": "通过：主要区块与中文文案可见" },
+    { "screen": "会员订阅页", "method": "simulator screenshot + OCR（iPhone 16 Pro）", "result": "通过：一屏展示主视觉、权益、周/年方案、价格、CTA、恢复购买与条款入口" },
+    { "screen": "会员拦截", "method": "深链直接进入课堂回放/会员绘本", "result": "通过：显示会员专属锁定，不执行受限内容" },
+    { "screen": "事件存储", "method": "检查模拟器 Application Support", "result": "schemaVersion=1，revision=1，73 条记录，seed 事件 1 条；启动重建校验通过" }
+  ],
+  "notRun": [
+    "真实 App Store 会员购买与恢复（模拟器无 Apple 账户；需在 Xcode Scheme 的 StoreKit 配置或沙盒账户下执行）",
+    "OSS 远程图片上传（Bucket、Endpoint、校验密钥未提供，Info.plist 当前为空）",
+    "客服反馈服务端联调（服务器 47.237.122.240:8090 未在本次静态验证中调用）",
+    "真机麦克风/语音识别/相机/日历权限交互",
+    "iPhone 15 Pro 模拟器启动（CoreSimulator 未完成启动，未取得截图）"
+  ],
+  "authorizedAdjustments": "见项目根目录 功能调整清单.md"
+}
